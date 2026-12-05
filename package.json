@@ -1,0 +1,15 @@
+{
+  "name": "aurelia",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx server/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
